@@ -1,0 +1,5 @@
+wind,humidity,rays,temp,predicted_weather
+east,wet,normal,mild,rainy
+south,dry,high,hot,rainy
+north,dry,high,mild,rainy
+south,dry,normal,mild,rainy
